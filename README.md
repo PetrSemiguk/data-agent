@@ -220,13 +220,6 @@ Dockerfile, docker-compose.yml, docker-compose.public.yml
   one container serves at most 3 active sessions.
 - Each answer costs a few cents of the user's API budget.
 
-## How this was built
-
-The project was developed with Claude Code (AI-assisted development). The
-architecture decisions, the evaluation method and how the results were checked are
-documented in this repository: [docs/architecture.md](docs/architecture.md) and
-[evals/RESULTS.md](evals/RESULTS.md).
-
 ## License
 
 [MIT](LICENSE)
